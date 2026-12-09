@@ -1,0 +1,59 @@
+{
+  "records": [
+    {
+      "order_id": "ORD-1001",
+      "customer_id": "CUST-1004",
+      "order_date": "2026-06-28",
+      "region": "East",
+      "channel": "Phone",
+      "category": "Electronics",
+      "product": "USB-C Hub",
+      "quantity": 3,
+      "unit_price": 45.0
+    },
+    {
+      "order_id": "ORD-1002",
+      "customer_id": "CUST-1018",
+      "order_date": "2026-02-13",
+      "region": "North",
+      "channel": "Phone",
+      "category": "Electronics",
+      "product": "USB-C Hub",
+      "quantity": 3,
+      "unit_price": 45.0
+    },
+    {
+      "order_id": "ORD-1003",
+      "customer_id": "CUST-1012",
+      "order_date": "2026-10-07",
+      "region": "North",
+      "channel": "Online",
+      "category": "Beauty",
+      "product": "Sunscreen SPF 50",
+      "quantity": 2,
+      "unit_price": 22.0
+    },
+    {
+      "order_id": "ORD-1004",
+      "customer_id": "CUST-1008",
+      "order_date": "2026-02-13",
+      "region": "East",
+      "channel": "Store",
+      "category": "Apparel",
+      "product": "Running Shoes",
+      "quantity": 3,
+      "unit_price": 110.0
+    },
+    {
+      "order_id": "ORD-1005",
+      "customer_id": "CUST-1012",
+      "order_date": "2026-04-22",
+      "region": "East",
+      "channel": "Phone",
+      "category": "Home & Kitchen",
+      "product": "Cookware Set",
+      "quantity": 1,
+      "unit_price": 199.99
+    }
+  ]
+}

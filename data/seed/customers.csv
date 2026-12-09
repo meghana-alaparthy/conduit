@@ -1,0 +1,25 @@
+customer_id,name,email,region,segment,signup_date
+CUST-1001,Ava M.,ava.m1@example.com,North,Consumer,2025-11-04
+CUST-1002,Liam K.,liam.k2@example.com,South,Business,2025-01-24
+CUST-1003,Maya R.,maya.r3@example.com,East,Enterprise,2025-05-08
+CUST-1004,Noah S.,noah.s4@example.com,West,Consumer,2025-04-05
+CUST-1005,Zoe T.,zoe.t5@example.com,Central,Business,2025-12-04
+CUST-1006,Ethan P.,ethan.p6@example.com,North,Enterprise,2025-11-24
+CUST-1007,Priya D.,priya.d7@example.com,South,Consumer,2025-09-03
+CUST-1008,Lucas B.,lucas.b8@example.com,East,Business,2025-10-14
+CUST-1009,Nina H.,nina.h9@example.com,West,Enterprise,2025-01-01
+CUST-1010,Omar G.,omar.g10@example.com,Central,Consumer,2025-02-07
+CUST-1011,Sara N.,sara.n11@example.com,North,Business,2025-04-17
+CUST-1012,Felix W.,felix.w12@example.com,South,Enterprise,2025-10-01
+CUST-1013,Ivy C.,ivy.c13@example.com,East,Consumer,2025-09-07
+CUST-1014,Hugo F.,hugo.f14@example.com,West,Business,2025-12-21
+CUST-1015,Lena L.,lena.l15@example.com,Central,Enterprise,2025-12-18
+CUST-1016,Arjun V.,arjun.v16@example.com,North,Consumer,2025-07-08
+CUST-1017,Tara M.,tara.m17@example.com,South,Business,2025-08-19
+CUST-1018,Miles K.,miles.k18@example.com,East,Enterprise,2025-05-26
+CUST-1019,Ruby R.,ruby.r19@example.com,West,Consumer,2025-01-25
+CUST-1020,Kiran S.,kiran.s20@example.com,Central,Business,2025-03-23
+CUST-1021,Elena T.,elena.t21@example.com,North,Enterprise,2025-07-11
+CUST-1022,Dario P.,dario.p22@example.com,South,Consumer,2025-05-05
+CUST-1023,Wren D.,wren.d23@example.com,East,Business,2025-04-25
+CUST-1024,Silas B.,silas.b24@example.com,West,Enterprise,2025-06-04

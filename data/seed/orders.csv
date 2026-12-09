@@ -1,0 +1,53 @@
+order_id,customer_id,order_date,region,channel,category,product,quantity,unit_price
+ORD-1001,CUST-1004,2026-06-28,East,Phone,Electronics,USB-C Hub,3,45.0
+ORD-1002,CUST-1018,2026-02-13,North,Phone,Electronics,USB-C Hub,3,45.0
+ORD-1003,CUST-1012,2026-10-07,North,Online,Beauty,Sunscreen SPF 50,2,22.0
+ORD-1004,CUST-1008,2026-02-13,East,Store,Apparel,Running Shoes,3,110.0
+ORD-1005,CUST-1012,2026-04-22,East,Phone,Home & Kitchen,Cookware Set,1,199.99
+ORD-1006,CUST-1006,2026-09-24,South,Online,Books,Data Engineering Guide,4,49.0
+ORD-1007,CUST-1021,2026-12-18,South,Phone,Sports,Camping Tent,3,179.95
+ORD-1008,CUST-1002,2026-06-13,East,Online,Electronics,Mechanical Keyboard,2,129.5
+ORD-1009,CUST-1011,2026-04-21,West,Store,Books,Data Engineering Guide,4,49.0
+ORD-1010,CUST-1005,2026-04-24,Central,Phone,Home & Kitchen,Cookware Set,3,199.99
+ORD-1011,CUST-1014,2026-10-13,East,Online,Beauty,Sunscreen SPF 50,2,22.0
+ORD-1012,CUST-1003,2026-01-28,North,Online,Books,Design Patterns,2,54.95
+ORD-1013,CUST-1020,2026-02-13,West,Phone,Beauty,Shampoo Set,4,29.5
+ORD-1014,CUST-1018,2026-01-22,North,Phone,Books,Design Patterns,5,54.95
+ORD-1015,CUST-1004,2026-05-14,South,Store,Apparel,Wool Sweater,1,68.0
+ORD-1016,CUST-1009,2026-09-25,South,Phone,Beauty,Sunscreen SPF 50,1,22.0
+ORD-1017,CUST-1021,2026-09-20,South,Online,Beauty,Shampoo Set,3,29.5
+ORD-1018,CUST-1020,2026-06-16,North,Online,Home & Kitchen,Coffee Maker,3,89.95
+ORD-1019,CUST-1002,2026-04-19,North,Online,Apparel,Denim Jacket,4,85.0
+ORD-1020,CUST-1005,2026-11-16,Central,Online,Electronics,Mechanical Keyboard,3,129.5
+ORD-1021,CUST-1014,2026-04-18,South,Phone,Books,Data Engineering Guide,3,49.0
+ORD-1022,CUST-1015,2026-09-15,North,Online,Sports,Camping Tent,2,179.95
+ORD-1023,CUST-1001,2026-10-18,South,Phone,Electronics,4K Monitor,2,299.0
+ORD-1024,CUST-1023,2026-11-02,South,Online,Electronics,Wireless Headphones,1,79.99
+ORD-1025,CUST-1017,2026-04-09,West,Online,Apparel,Running Shoes,5,110.0
+ORD-1026,CUST-1008,2026-08-26,West,Online,Home & Kitchen,Blender,1,64.5
+ORD-1027,CUST-1012,2026-07-14,West,Phone,Electronics,USB-C Hub,1,45.0
+ORD-1028,CUST-1021,2026-02-02,West,Phone,Beauty,Sunscreen SPF 50,3,22.0
+ORD-1029,CUST-1007,2026-04-18,West,Online,Electronics,Mechanical Keyboard,4,129.5
+ORD-1030,CUST-1015,2026-04-28,North,Store,Home & Kitchen,Cookware Set,5,199.99
+ORD-1031,CUST-1021,2026-09-27,North,Online,Electronics,Wireless Headphones,2,79.99
+ORD-1032,CUST-1016,2026-08-07,West,Online,Home & Kitchen,Blender,2,64.5
+ORD-1033,CUST-1013,2026-05-26,West,Store,Sports,Yoga Mat,4,35.0
+ORD-1034,CUST-1018,2026-11-23,West,Online,Beauty,Sunscreen SPF 50,2,22.0
+ORD-1035,CUST-1002,2026-10-24,Central,Online,Apparel,Denim Jacket,3,85.0
+ORD-1036,CUST-1019,2026-08-17,Central,Online,Electronics,Wireless Headphones,1,79.99
+ORD-1037,CUST-1006,2026-02-20,North,Phone,Books,Python Cookbook,2,42.0
+ORD-1038,CUST-1019,2026-04-19,Central,Online,Sports,Yoga Mat,5,35.0
+ORD-1039,CUST-1022,2026-10-19,Central,Store,Electronics,USB-C Hub,3,45.0
+ORD-1040,CUST-1008,2026-05-13,South,Phone,Home & Kitchen,Cookware Set,3,199.99
+ORD-1041,CUST-1003,2026-01-15,Central,Phone,Sports,Camping Tent,1,179.95
+ORD-1042,CUST-1017,2026-05-05,East,Online,Electronics,Mechanical Keyboard,2,129.5
+ORD-1043,CUST-1006,2026-08-27,Central,Phone,Apparel,Wool Sweater,3,68.0
+ORD-1044,CUST-1017,2026-01-22,Central,Store,Books,Data Engineering Guide,1,49.0
+ORD-1045,CUST-1004,2026-02-24,Central,Online,Home & Kitchen,Cookware Set,3,199.99
+ORD-1046,CUST-1023,2026-06-07,East,Phone,Apparel,Denim Jacket,4,85.0
+ORD-1047,CUST-1003,2026-11-14,East,Online,Apparel,Running Shoes,1,110.0
+ORD-1048,CUST-1021,2026-05-06,West,Phone,Apparel,Denim Jacket,4,85.0
+ORD-9001,CUST-1001,2026-03-14,North,Online,Electronics,USB-C Hub,-2,45.0
+ORD-9002,CUST-9999,2026-04-02,South,Store,Books,Python Cookbook,1,42.0
+ORD-9003,CUST-1005,2026-13-40,East,Online,Apparel,Backpack,1,55.0
+ORD-1001,CUST-1004,2026-06-28,East,Phone,Electronics,USB-C Hub,3,999.0
